@@ -1,0 +1,21 @@
+{
+  "full": {
+    "mae": 129.09608411267553,
+    "rmse": 638.8600313826502,
+    "wape": 0.053959779719534084,
+    "best_iterations": 295,
+    "baseline_mae": 1148.923725716686
+  },
+  "chart": {
+    "mae": 149.5938099071396,
+    "rmse": 649.8425971079703,
+    "wape": 0.06252745066186356,
+    "best_iterations": 789,
+    "baseline_mae": 1148.923725716686
+  },
+  "training_rows": 38477,
+  "holdout_rows": 9523,
+  "missing_weight": 300,
+  "nonpositive_weight": 292,
+  "missing_market_index": 374
+}
